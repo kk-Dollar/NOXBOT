@@ -1,3 +1,5 @@
+# Ignore VS Code folder in noxbot_bringup
+software/ros2_ws/src/noxbot_bringup/.vscode/
 # Ignore sensitive sdkconfig in STM32 folder
 hardware/stm32/noxbot_stm32/sdkconfig
 # ROS2 build and install folders
