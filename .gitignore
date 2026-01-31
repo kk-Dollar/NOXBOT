@@ -12,6 +12,38 @@ hardware/stm32/.vscode/
 hardware/esp32/build/
 hardware/esp32/.vscode/
 
+# ESP-IDF and micro-ROS specific
+hardware/esp32/noxbot_esp32/build/
+hardware/esp32/noxbot_esp32/.vscode/
+hardware/esp32/noxbot_esp32/.idea/
+hardware/esp32/noxbot_esp32/.cproject
+hardware/esp32/noxbot_esp32/.project
+hardware/esp32/noxbot_esp32/.settings/
+hardware/esp32/noxbot_esp32/sdkconfig
+hardware/esp32/noxbot_esp32/sdkconfig.old
+hardware/esp32/noxbot_esp32/config.env
+hardware/esp32/noxbot_esp32/*.log
+hardware/esp32/noxbot_esp32/*.bin
+hardware/esp32/noxbot_esp32/*.elf
+hardware/esp32/noxbot_esp32/*.map
+hardware/esp32/noxbot_esp32/.gdb_history
+hardware/esp32/noxbot_esp32/.DS_Store
+hardware/esp32/noxbot_esp32/.vscode/browse.vc.db
+hardware/esp32/noxbot_esp32/.vscode/browse.vc.db-shm
+hardware/esp32/noxbot_esp32/.vscode/browse.vc.db-wal
+
+# Remove credentials and secrets
+hardware/esp32/noxbot_esp32/*.env
+hardware/esp32/noxbot_esp32/*.secret
+hardware/esp32/noxbot_esp32/*.key
+hardware/esp32/noxbot_esp32/*.pem
+hardware/esp32/noxbot_esp32/*.cert
+
+# Remove large ROS2 IDE files
+software/ros2_ws/src/noxbot_bringup/.vscode/browse.vc.db
+software/ros2_ws/src/noxbot_bringup/.vscode/browse.vc.db-shm
+software/ros2_ws/src/noxbot_bringup/.vscode/browse.vc.db-wal
+
 # Python cache
 __pycache__/
 *.pyc
