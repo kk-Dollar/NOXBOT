@@ -1,3 +1,5 @@
+# Ignore sensitive sdkconfig in STM32 folder
+hardware/stm32/noxbot_stm32/sdkconfig
 # ROS2 build and install folders
 software/ros2_ws/build/
 software/ros2_ws/install/
@@ -7,6 +9,10 @@ software/ros2_ws/log/
 hardware/stm32/Debug/
 hardware/stm32/.settings/
 hardware/stm32/.vscode/
+
+# Ignore STM32 noxbot_stm32 Debug and Drivers folders
+hardware/stm32/noxbot_stm32/Debug/
+hardware/stm32/noxbot_stm32/Drivers/
 
 # ESP32 build output
 hardware/esp32/build/
@@ -52,6 +58,11 @@ __pycache__/
 *.pyc
 
 # IDE/project files
+
+# Ignore all VS Code settings and workspace folders
+.vscode/
+**/.vscode/
+**/.vscode/*
 *.code-workspace
 *.swp
 *.swo
