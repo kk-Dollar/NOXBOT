@@ -43,6 +43,22 @@ hardware/esp32/noxbot_esp32/.vscode/browse.vc.db-wal
 # Exclude ESP-IDF components folder (contains submodules/large files)
 hardware/esp32/noxbot_esp32/components/
 
+# Ignore all micro-ROS and third-party libraries
+hardware/esp32/noxbot_esp32/components/micro_ros_espidf_component/
+
+# Ignore STM32 library folders
+hardware/stm32/noxbot_stm32/Drivers/
+hardware/stm32/noxbot_stm32/.settings/
+hardware/stm32/noxbot_stm32/Debug/
+
+# Ignore all build and IDE folders recursively
+**/build/
+**/.vscode/
+**/.idea/
+**/.settings/
+**/Debug/
+**/Drivers/
+
 # Remove credentials and secrets
 hardware/esp32/noxbot_esp32/*.env
 hardware/esp32/noxbot_esp32/*.secret
