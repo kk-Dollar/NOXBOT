@@ -1,0 +1,17 @@
+{
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/krishna/ros2_ws/install/noxbot_description_description/lib/python3.10/site-packages",
+        "/home/krishna/ros2_ws/install/bt_action_server/lib/python3.10/site-packages",
+        "/home/krishna/microros_ws/install/micro_ros_msgs/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/krishna/ros2_ws/install/noxbot_description_description/lib/python3.10/site-packages",
+        "/home/krishna/ros2_ws/install/bt_action_server/lib/python3.10/site-packages",
+        "/home/krishna/microros_ws/install/micro_ros_msgs/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

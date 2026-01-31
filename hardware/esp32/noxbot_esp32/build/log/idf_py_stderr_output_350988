@@ -1,0 +1,352 @@
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyUSB0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_reallocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m63[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_zero_allocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m65[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_zero_allocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m65[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x40081ad2: [0;33mpanic_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m452[0m
+[0m--- 0x40089df1: [0;33mesp_system_abort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m84[0m
+[0m--- 0x40090f4a: [0;33mabort[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x4008e983: [0;33mmulti_heap_assert[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap_platform.h[0m[0m:[1;31m56[0m
+[0m--- (inlined by) [0;33massert_valid_block[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m114[0m
+[0m--- 0x4008ea72: [0;33mmulti_heap_realloc_impl[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/multi_heap.c[0m[0m:[1;31m243[0m
+[0m--- 0x40082444: [0;33mheap_caps_realloc_base[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m442[0m
+[0m--- 0x400824a8: [0;33mheap_caps_realloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m474[0m
+[0m--- 0x400824df: [0;33mheap_caps_realloc_default[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/heap/heap_caps.c[0m[0m:[1;31m256[0m
+[0m--- 0x400910a9: [0;33mrealloc[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/newlib/heap.c[0m[0m:[1;31m34[0m
+[0m--- 0x400d88d9: [0;33m__default_zero_allocate[0m[0m at [0;32mallocator.c[0m[0m:[1;31m?[0m
+[0m--- 0x400d94d9: [0;33mrosidl_runtime_c__String__assign[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x400d741a: [0;33mmicroros_task[0m[0m at [0;32m/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c[0m[0m:[1;31m65[0m
+[0m--- 0x4008c83d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m162[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m
+[0m--- 0x40080400: [0;33m_init[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x4008146c: [0;33mcall_start_cpu1[0m[0m at [0;32m/home/krishna/esp/esp-idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m157[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cf57b8170a2a6767f5963b6082334bfe813175d6c7c4e9d509a7a912a653f3f7[0m

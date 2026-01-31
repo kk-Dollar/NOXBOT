@@ -1,0 +1,3 @@
+../Core/Src/uart_link.c:23:19:UART_Link_Init	1
+../Core/Src/uart_link.c:34:19:UART_Link_SendEncoder	1
+../Core/Src/uart_link.c:48:19:UART_Link_ReadWheelCmd	4

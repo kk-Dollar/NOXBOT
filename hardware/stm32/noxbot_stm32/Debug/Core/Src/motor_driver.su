@@ -1,0 +1,7 @@
+../Core/Src/motor_driver.c:18:14:clamp	24	static
+../Core/Src/motor_driver.c:26:13:set_dir	24	static
+../Core/Src/motor_driver.c:41:13:set_pwm	24	static
+../Core/Src/motor_driver.c:49:6:motor_driver_init	8	static
+../Core/Src/motor_driver.c:66:6:motor_enable	8	static
+../Core/Src/motor_driver.c:71:6:motor_disable	8	static
+../Core/Src/motor_driver.c:81:6:motor_set_output	40	static

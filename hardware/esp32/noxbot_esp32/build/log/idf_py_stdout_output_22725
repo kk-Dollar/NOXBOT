@@ -1,0 +1,31 @@
+[0/2] Re-checking globbed directories...
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/krishna/esp_projects/noxbot_esp32/build/bootloader/esp-idf/esptool_py && /home/krishna/.espressif/python_env/idf5.1_py3.10_env/bin/python /home/krishna/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/krishna/esp_projects/noxbot_esp32/build/bootloader/bootloader.bin
+Bootloader binary size 0x6810 bytes. 0x7f0 bytes (7%) free.
+[2/7] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/microros_node.c.obj
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c: In function 'microros_task':
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c:47:15: warning: unused variable 'ret' [-Wunused-variable]
+   47 |     rcl_ret_t ret;
+      |               ^~~
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c: In function 'microros_start':
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c:135:13: warning: ignoring return value of 'rcl_init_options_fini' declared with attribute 'warn_unused_result' [-Wunused-result]
+  135 |             rcl_init_options_fini(&init_options);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c:147:13: warning: ignoring return value of 'rcl_init_options_fini' declared with attribute 'warn_unused_result' [-Wunused-result]
+  147 |             rcl_init_options_fini(&init_options);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c: In function 'microros_task':
+/home/krishna/esp_projects/noxbot_esp32/main/microros_node.c:97:19: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+   97 |             (void)rcl_publish(&fb_pub, &fb_msg, NULL);
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[3/7] Linking C static library esp-idf/main/libmain.a
+[4/7] Generating ld/sections.ld
+[5/7] Linking CXX executable noxbot_esp32.elf
+[6/7] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32 image...
+Merged 27 ELF sections
+Successfully created esp32 image.
+Generated /home/krishna/esp_projects/noxbot_esp32/build/noxbot_esp32.bin
+[7/7] cd /home/krishna/esp_projects/noxbot_esp32/build/esp-idf/esptool_py && /home/krishna/.espressif/python_env/idf5.1_py3.10_env/bin/python /home/krishna/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/krishna/esp_projects/noxbot_esp32/build/partition_table/partition-table.bin /home/krishna/esp_projects/noxbot_esp32/build/noxbot_esp32.bin
+noxbot_esp32.bin binary size 0xd3240 bytes. Smallest app partition is 0x100000 bytes. 0x2cdc0 bytes (18%) free.

@@ -1,0 +1,40 @@
+# ROS2 build and install folders
+software/ros2_ws/build/
+software/ros2_ws/install/
+software/ros2_ws/log/
+
+# STM32 build output
+hardware/stm32/Debug/
+hardware/stm32/.settings/
+hardware/stm32/.vscode/
+
+# ESP32 build output
+hardware/esp32/build/
+hardware/esp32/.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE/project files
+*.code-workspace
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*.user
+*.DS_Store
+
+# Credentials and secrets
+*.env
+*.secret
+*.key
+*.pem
+*.cert
+sdkconfig
+sdkconfig.old
+config.env
+
+# Misc
+*.log
