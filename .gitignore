@@ -79,6 +79,7 @@ __pycache__/
 
 # Ignore all VS Code settings and workspace folders
 .vscode/
+.vscode/browse.vc.db
 **/.vscode/
 **/.vscode/*
 *.code-workspace
