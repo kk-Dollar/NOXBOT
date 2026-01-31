@@ -1,3 +1,0 @@
-../Core/Src/as5600.c:36:26:as5600_read_raw	40	static
-../Core/Src/as5600.c:59:19:AS5600_Init	4	static
-../Core/Src/as5600.c:65:19:AS5600_ReadPosVel	56	static

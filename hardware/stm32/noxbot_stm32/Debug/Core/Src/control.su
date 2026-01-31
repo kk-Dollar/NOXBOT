@@ -1,6 +1,0 @@
-../Core/Src/control.c:41:14:clamp	24	static
-../Core/Src/control.c:49:14:ramp	32	static
-../Core/Src/control.c:63:6:control_init	8	static
-../Core/Src/control.c:81:6:control_set_target	24	static
-../Core/Src/control.c:99:6:control_update	32	static
-../Core/Src/control.c:166:6:HAL_TIM_PeriodElapsedCallback	16	static
