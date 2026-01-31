@@ -32,6 +32,9 @@ hardware/esp32/noxbot_esp32/.vscode/browse.vc.db
 hardware/esp32/noxbot_esp32/.vscode/browse.vc.db-shm
 hardware/esp32/noxbot_esp32/.vscode/browse.vc.db-wal
 
+# Exclude ESP-IDF components folder (contains submodules/large files)
+hardware/esp32/noxbot_esp32/components/
+
 # Remove credentials and secrets
 hardware/esp32/noxbot_esp32/*.env
 hardware/esp32/noxbot_esp32/*.secret
