@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/krishna/ros2_ws/install/noxbot_hardware/include/**",
+        "/home/krishna/ros2_ws/install/custom_controller/include/**",
+        "/home/krishna/ros2_ws/install/bt_action_server/include/**",
+        "/home/krishna/microros_ws/install/micro_ros_agent/include/**",
+        "/home/krishna/microros_ws/install/micro_ros_msgs/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/krishna/NOXBOT/hardware/hardware_interface/noxbot_hardware/include/**",
+        "/home/krishna/NOXBOT/software/ros2_ws/src/noxbot_hardware/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
