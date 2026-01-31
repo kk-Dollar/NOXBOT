@@ -20,6 +20,8 @@ hardware/stm32/noxbot_stm32/Drivers/
 hardware/esp32/build/
 hardware/esp32/.vscode/
 
+bfg-1.14.0.jar
+
 # ESP-IDF and micro-ROS specific
 hardware/esp32/noxbot_esp32/build/
 hardware/esp32/noxbot_esp32/.vscode/
@@ -58,6 +60,8 @@ hardware/stm32/noxbot_stm32/Debug/
 **/.settings/
 **/Debug/
 **/Drivers/
+
+
 
 # Remove credentials and secrets
 hardware/esp32/noxbot_esp32/*.env
@@ -103,3 +107,6 @@ config.env
 
 # Misc
 *.log
+*.jar
+*.db
+*.vscode
